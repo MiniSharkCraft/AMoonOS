@@ -1,0 +1,17 @@
+[package]
+name = "amoonos-kernel"
+version = "0.1.0"
+edition = "2021"
+authors = ["CongMC"]
+description = "AMoonOS - A bare-metal OS kernel written in Rust"
+
+[dependencies]
+font8x8 = { version = "0.2", default-features = false }
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = 2
+lto = true
